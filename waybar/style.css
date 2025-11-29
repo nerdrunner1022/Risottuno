@@ -29,7 +29,7 @@ tooltip label {
     border-bottom: 3px solid white;
 }
 
-#battery, #network, #pulseaudio, #backlight, #power-profiles-daemon, .custom-power, #load, #custom-notification {
+#battery, #network, #pulseaudio, #backlight, #power-profiles-daemon, .custom-power, #load, #custom-notification, #bluetooth {
     padding: 0 10px;
 }
 

@@ -68,10 +68,6 @@
       "key": "{#separator}│  {#keys}󰞷 Shell"
     },
     {
-      "type": "terminalfont",
-      "key": "{#separator}│  {#keys}󰛖 Font"
-    },
-    {
       "type": "custom",
       "format": "{#1}│"
     },

@@ -2,3 +2,8 @@
 //@theme "/home/nerdrunner/.local/share/rofi/themes/spotlight-dark.rasi"
 
 @theme "/home/nerdrunner/.local/share/rofi/themes/HyprAbstract.rasi"
+
+configuration{
+    disable-history: true;
+    sorting-method: "fzf";
+  }
