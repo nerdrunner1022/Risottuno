@@ -6,7 +6,7 @@ add_newline = true
 
 # Replace the '❯' symbol in the prompt with '➜'
 [character] # The name of the module we are configuring is 'character'
-success_symbol = '[➜](bold green)' # The 'success_symbol' segment is being set to '➜' with the color 'bold green'
+success_symbol = '[❯](bold green)' # The 'success_symbol' segment is being set to '➜' with the color 'bold green'
 
 # Disable the package module, hiding it from the prompt completely
 [package]
@@ -23,8 +23,19 @@ show_always = true
 
 # ~/.config/starship.toml
 
+[shell]
+zsh_indicator = 'zsh'
+bash_indicator = 'bash'
+unknown_indicator = '?'
+style = 'cyan bold'
+disabled = false
+
+# ~/.config/starship.toml
+
 [time]
 disabled = true
 format = '[\[ $time \]]($style) '
 time_format = '%R'
 utc_time_offset = '+5.30'
+
+
