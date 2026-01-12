@@ -5,11 +5,12 @@
       "top": 2,
       "left": 1,
       "right": 2
-    }
-  },
+    },
+       "type": "small",
+    },
   "display": {
     "separator": "  "
-  },
+     },
   "modules": [
     // Title
     {
@@ -30,15 +31,6 @@
       "key": "{#separator}│  {#keys}󰒋 Kernel"
     },
     {
-      "type": "uptime",
-      "key": "{#separator}│  {#keys}󰅐 Uptime"
-    },
-    {
-      "type": "packages",
-      "key": "{#separator}│  {#keys}󰏖 Packages",
-      "format": "{all}"
-    },
-    {
       "type": "custom",
       "format": "{#1}│"
     },
@@ -54,14 +46,6 @@
     {
       "type": "wm",
       "key": "{#separator}│  {#keys}󱂬 WM"
-    },
-    {
-      "type": "wmtheme",
-      "key": "{#separator}│  {#keys}󰉼 Theme"
-    },
-    {
-      "type": "display",
-      "key": "{#separator}│  {#keys}󰹑 Resolution"
     },
     {
       "type": "shell",
@@ -84,15 +68,15 @@
       "type": "gpu",
       "key": "{#separator}│  {#keys}󰢮 GPU"
     },
-    {
-      "type": "memory",
-      "key": "{#separator}│  {#keys}󰍛 Memory"
-    },
-    {
-      "type": "disk",
-      "key": "{#separator}│  {#keys}󰋊 Disk (/)",
-      "folders": "/"
-    },
+    // {
+    //   "type": "memory",
+    //   "key": "{#separator}│  {#keys}󰍛 Memory"
+    // },
+    // {
+    //   "type": "disk",
+    //   "key": "{#separator}│  {#keys}󰋊 Disk (/)",
+    //   "folders": "/"
+    // },
     {
       "type": "custom",
       "format": "{#1}│"
