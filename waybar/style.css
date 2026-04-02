@@ -24,9 +24,20 @@ tooltip label {
     border-bottom: 3px solid transparent;
 }
 
-#workspaces button.focused {
-    background: #64727D;
-    border-bottom: 3px solid white;
+#workspaces button:hover {
+    border: 1px solid #f1f1f1;
+}
+
+#workspaces button.active{
+  background: #f1f1f1;
+  color: #252525;
+  min-width: 25px;
+  transition: all 250ms ease-in-out;
+ }
+
+
+#workspaces button.urgent{
+   border: 2px solid red;
 }
 
 #battery, #network, #pulseaudio, #backlight, #power-profiles-daemon, .custom-power, #load, #custom-notification, #bluetooth {

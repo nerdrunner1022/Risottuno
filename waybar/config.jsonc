@@ -1,6 +1,7 @@
 {
     "layer": "top",
     "height": 35,
+    "spacing": 2,
     "modules-left": [
         "hyprland/workspaces"
     ],
@@ -19,13 +20,14 @@
         "custom/power"
     ],
     "hyprland/workspaces": {
-        "format": "{icon}",
-        "on-click": "activate",
-        "format-icons": {
-            "urgent": "",
-            "active": "",
-            "default": ""
-        },
+    //    "format": "{icon}",
+    //    "on-click": "activate",
+    //    "format-icons": {
+    //        "urgent": "",
+    //        "active": "",
+    //        "default": ""
+    //    },
+        "format": "{name}",
         "sort-by-number": true
     },
     "battery": {
@@ -94,14 +96,14 @@
     "pulseaudio": {
         // "scroll-step": 1, // %, can be a float
         "format": "{volume}% {icon} {format_source}",
-        "format-bluetooth": "{volume}% {icon} {format_source}",
+        "format-bluetooth": "{volume}% {icon}  {format_source}",
         "format-bluetooth-muted": "󰝟 {icon} {format_source}",
         "format-muted": "󰝟 {format_source}",
         "format-source": "{volume}% ",
         "format-source-muted": "",
         "format-icons": {
             "headphone": "",
-            "hands-free": "",
+            "hands-free": "󱡏",
             "headset": "󰋎",
             "phone": "",
             "portable": "",

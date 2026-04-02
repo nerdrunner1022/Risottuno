@@ -1,7 +1,7 @@
 #!/usr/bin/bash
 
 # notification_timeout=250
-step=2
+step=1
 muted_icon="/home/nerdrunner/Pictures/Icons/mute.svg"
 unmuted_icon="/home/nerdrunner/Pictures/Icons/sound.svg"
 
